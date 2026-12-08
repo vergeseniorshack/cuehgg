@@ -1,0 +1,36 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Binaries
+flatex-pdf-cli
+flatex-pdf-cli-test
+*.o
+*.a
+*.so
+
+# macOS
+.DS_Store
+
+# Output files
+*.json
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing
+*.test
+*.out
+
+# Go
+/vendor/
+
+# Python (redaction skill tooling)
+__pycache__/
+
+sensitive_test_docs/
+
+# Superpowers (internal development/planning docs)
+.superpowers/
+docs/superpowers/
