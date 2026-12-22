@@ -1,5 +1,5 @@
-github.com/coregx/gxpdf v0.9.10 h1:QogXZJUJ9uUuQIdbkkhWVAwEgZ18mXPow4psHp3Mdu0=
-github.com/coregx/gxpdf v0.9.10/go.mod h1:xfuinkWtDuEUnxvf9E4ovYDw9MOyXdSRzuTtn2/l43Q=
+github.com/coregx/gxpdf v0.9.11 h1:ZtR4l6uS9S+Wz+7uI70ki3vaflDAIERWsnhXWaVZJnM=
+github.com/coregx/gxpdf v0.9.11/go.mod h1:xfuinkWtDuEUnxvf9E4ovYDw9MOyXdSRzuTtn2/l43Q=
 github.com/richardlehane/mscfb v1.0.9 h1:8xdd9auUvXbFoCw3L9h1spnQHZgjNsSX+ek46J6A9tE=
 github.com/richardlehane/mscfb v1.0.9/go.mod h1:pe0+IUIc0AHh0+teNzBlJCtSyZdFOGgV4ZK9bsoV+Jo=
 github.com/richardlehane/msoleps v1.0.6 h1:9BvkpjvD+iUBalUY4esMwv6uBkfOip/Lzvd93jvR9gg=

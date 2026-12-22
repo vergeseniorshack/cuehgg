@@ -2,7 +2,7 @@ module github.com/welworx/flatex-pdf-cli
 
 go 1.26.6
 
-require github.com/coregx/gxpdf v0.9.10
+require github.com/coregx/gxpdf v0.9.11
 
 require (
 	github.com/richardlehane/mscfb v1.0.9 // indirect
